@@ -11,10 +11,80 @@ h1 { font-size: 1.6rem; }
 h2 { font-size: 1.15rem; margin-top: 1.8rem; }
 .note { background: #f4f6f8; border: 1px solid #d0d7de; padding: 0.9rem 1rem; font-family: Arial, sans-serif; font-size: 0.92rem; }
 address { font-style: normal; margin-top: 2rem; }
+html { scroll-padding-top: 1rem; }
+body { overflow-wrap: anywhere; }
+header, main, #general { font-family: system-ui, sans-serif; }
+header { border-top: 4px solid #07598a; padding-top: 1.25rem; }
+.brand { color: #07598a; font-weight: 700; margin: 0; }
+h1 { font-size: clamp(1.85rem, 5vw, 2.65rem); margin: .25rem 0; line-height: 1.2; }
+.date { margin: .6rem 0 1.25rem; color: #435568; }
+a { color: #005780; text-underline-offset: .18em; }
+a:focus-visible { outline: 3px solid #c47703; outline-offset: 3px; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; padding: .75rem 0; border-block: 1px solid #c6d5df; }
+nav a { padding: .45rem 0; font-weight: 600; }
+main { line-height: 1.65; }
+main h2, #general { font-size: 1.4rem; line-height: 1.3; color: #123956; }
+main li { margin-block: .65rem; }
+main ol, main ul { padding-left: 1.35rem; }
+.choices { border-left: 4px solid #07598a; padding: 1.25rem; background: #f1f7fb; }
+.choices h2 { margin-top: 0; }
+#general { border-top: 2px solid #c6d5df; padding-top: 1.5rem; }
 </style>
 </head>
 <body>
-<p class="note">This page republishes Control Solutions LLC's Privacy Statement as last published at
+<header>
+<p class="brand">Control Solutions LLC</p>
+<h1>Privacy statement</h1>
+<p class="date">CS Programmer and CS Cloud · Updated December 17, 2026</p>
+<nav aria-label="Privacy choices">
+<a href="#delete-data">Delete selected data</a>
+<a href="https://csllc.github.io/cs-cloud/delete-account/">Delete your account</a>
+<a href="#retention">What we keep</a>
+<a href="#general">General privacy statement</a>
+</nav>
+</header>
+<main>
+<h2>CS Programmer and CS Cloud</h2>
+<p>This section describes how Control Solutions LLC handles information in CS Programmer and your shared CS Cloud account. For these products, use <a href="mailto:apps@controls.com">apps@controls.com</a> for privacy requests and account recovery. Our <a href="#general">general privacy statement</a> below describes your other rights and contact options.</p>
+
+<section id="delete-data" class="choices">
+<h2>Delete selected data and keep your account</h2>
+<p>To request deletion of specific personal information from CS Programmer or CS Cloud, email <a href="mailto:apps@controls.com?subject=Personal%20data%20deletion%20request">apps@controls.com</a>. Name the product, identify the information you want removed and say you want to keep your account. Do not send passwords or verification codes. You can make a request without creating an account.</p>
+<p>We verify your identity or authority and review what can be deleted. We can remove eligible personal information while keeping your account open. An active account requires a sign-in email and user ID. Some records may remain for the reasons described under <a href="#retention">What we keep and for how long</a>.</p>
+<ul>
+<li><strong>Profile photo.</strong> Sign in to <a href="https://csllc.github.io/cs-cloud/account">CS Cloud Personal Information</a> and choose <strong>Remove photo</strong>. This deletes the current stored photo. A record of the change remains.</li>
+<li><strong>Name and email.</strong> You can edit your name or verify a replacement email on the same page. Changing a value does not erase the history of the change.</li>
+<li><strong>Files and logs.</strong> In CS Programmer, select a saved file and choose <strong>Delete file</strong>. You can also delete individual logs in Factory Access when available. This removes local copies. Company files may download again, and copies already shared with others remain with them.</li>
+</ul>
+</section>
+
+<h2 id="delete-account">Delete your shared account</h2>
+<p>Deleting your CS Cloud account affects CS Programmer, IoT Dashboard, Documentation Portal and other connected services. Transfer any organization you own first. The last active CS administrator must arrange for another active administrator before deleting their account.</p>
+<ol>
+<li>Open <a href="https://csllc.github.io/cs-cloud/delete-account/">Delete your CS Cloud account</a> or choose <strong>Sign-In and Security → Delete my CS Cloud account</strong> in CS Cloud. In CS Programmer 3.2.0, you can also choose <strong>Delete account</strong> on the sign-in screen or under Settings → Account.</li>
+<li>Check the account in your browser. Within ten minutes of signing in, enter the account email and choose <strong>Schedule deletion</strong>.</li>
+<li>Once we accept the request, we disable sign-in and suspend access to connected services. The confirmation shows the recovery deadline.</li>
+</ol>
+<p><strong>To recover your account within seven days,</strong> email <a href="mailto:apps@controls.com">apps@controls.com</a> immediately. A CS administrator must verify your identity and cancel the deletion before the deadline. Sending an email alone does not pause deletion. The current profile photo is preserved during recovery.</p>
+<p>After the seven-day recovery period, we permanently remove your sign-in account, active CS Cloud profile, current personal profile photo, memberships and access permissions once the required checks and cleanup succeed. Ownership or access changes and cleanup failures can delay completion.</p>
+
+<h2>What we use and why</h2>
+<p><strong>CS Programmer.</strong> You can use guest mode for features that do not require an account. We use your account email for sign-in and account management only. Your user ID, organization and permissions determine which features and files you can access. The app stores preferences, controller files and diagnostic logs on your device. If you choose to share a file, the recipient or app you select receives a copy. Company administrators can upload configuration files for other authorized users in the organization. We record the file name, upload details and account involved.</p>
+<p><strong>CS Cloud.</strong> We use your account ID, sign-in information, profile details, organization membership and permissions to manage your account and control access across connected services. Profile details may include your name and an optional photo. We record security and account activity to review access changes, investigate problems and protect accounts. These records may include account identifiers, previous profile details, IP addresses, browser or device information, event times and outcomes.</p>
+<p>We use Amazon Web Services for authentication, hosting and storage. We use encrypted connections to transfer account data and uploaded files. We use service permissions to limit access. Organization administrators can manage membership and access within their organization.</p>
+
+<h2 id="retention">What we keep and for how long</h2>
+<p>The seven days are a recovery period for account deletion. Separate retention rules apply to other records.</p>
+<ul>
+<li>Shared configuration files, organization records and IoT operational history may remain with the organization for its continuing operations. Account deletion does not remotely remove local files, controller settings or copies you shared.</li>
+<li>Security, registration, verification and administrative history can remain identifiable after deletion. Records may include your user ID, prior name or email, changes to access and the outcome of your request. We keep these records to investigate incidents, prevent misuse and document account decisions. Some records and service logs have no fixed automatic expiry.</li>
+<li>Standard service notifications are generally set to expire 90 days after the event or notice. Logs for the scheduled account deletion process have a 90-day retention setting. Temporary photo uploads are set to expire after one day. Records of access to organization images are configured to expire after 3,650 days. That period applies to access records only. Physical removal may take additional time after expiration.</li>
+<li>For records without a fixed period, retention depends on the ongoing service relationship, applicable recordkeeping obligations and the need to resolve disputes or investigations. Residual copies may remain in backups.</li>
+</ul>
+<p>For questions about a specific record, contact <a href="mailto:apps@controls.com">apps@controls.com</a>.</p>
+</main>
+<h2 id="general">General privacy statement</h2>
+<p class="note">The general statement below republishes Control Solutions LLC's Privacy Statement as last published at
 <code>https://www.controls.com/control-solutions-llc-privacy-statement/</code>
 (archived 15 November 2025). The original URL currently returns 404. Contact:
 <a href="mailto:sales@controls.com">sales@controls.com</a> · 630.806.7062 · 2520 Diehl Road, Aurora, IL 60502.</p>
